@@ -1,23 +1,18 @@
 {
+  "id": "/mdj-permit-sementara/",
   "name": "Sistem E-Permit MDJ",
   "short_name": "E-Permit MDJ",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/mdj-permit-sementara/",
+  "scope": "/mdj-permit-sementara/",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "logo.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "logo.png",
+      "src": "/mdj-permit-sementara/logo.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
