@@ -5,31 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="E-Permit MDJ">
     <title>Sistem E-Permit - MDJ</title>
-    <link rel="manifest" href="manifest.json?v=4">
+
+    <!-- Cache-buster v5 supaya telefon memuat turun versi terkini -->
+    <link rel="manifest" href="manifest.json?v=5">
     <link rel="icon" href="logo.png" type="image/png">
     <link rel="apple-touch-icon" href="logo.png">
+
     <style>
-        html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background-color: #0f172a; }
-        .iframe-container { width: 100%; height: calc(100% + 45px); margin-top: -45px; }
-        iframe { width: 100%; height: 100%; border: none; }
+        /* Paparan skrin penuh & sorokkan bar amaran atas Google Apps Script */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #0f172a;
+        }
+        .iframe-container {
+            width: 100%;
+            height: calc(100% + 45px);
+            margin-top: -45px;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
     </style>
 </head>
 <body>
     <div class="iframe-container">
+        <!-- GANTIKAN PAUTAN DI BAWAH DENGAN URL /exec BAHARU DARI E-PERMIT V2 -->
         <iframe
-            src="https://script.google.com/macros/s/AKfycbws3t0zveujwuFoINbkVKtRRlvvXzsa2pobNM5Wk4h_rCCb48X4zoKTtcPjor9VvzDgHA/exec"
+            src="https://script.google.com/macros/s/AKfycbzyoadGz-lRTds3Fw5nyVMI6dnPOHZhTlsQy5_i8sSE49RLzOmKj5hZxqOR5FaaXomI/exec"
             allow="geolocation *; camera *; microphone *; clipboard-write *"
             allowfullscreen>
         </iframe>
     </div>
+
     <script>
+        // Daftar Service Worker untuk sokongan App (PWA)
         if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('sw.js?v=4').catch(function(){});
+            navigator.serviceWorker.register('sw.js?v=5').catch(function() {});
         }
     </script>
 </body>
 </html>
-
-
